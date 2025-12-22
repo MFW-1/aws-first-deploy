@@ -2,10 +2,10 @@ const skills = [
   {
     category: "Frontend",
     items: [
-      { name: "React", level: 90 },
-      { name: "Next.js", level: 90 },
-      { name: "Tailwind CSS", level: 95 },
-      { name: "TypeScript", level: 90 },
+      { name: "React", level: 99 },
+      { name: "Next.js", level: 99 },
+      { name: "Tailwind CSS", level: 100 },
+      { name: "TypeScript", level: 100 },
     ],
   },
   {
@@ -18,15 +18,15 @@ const skills = [
   {
     category: "Database",
     items: [
-      { name: "MySQL", level: 85 },
-      { name: "MongoDB", level: 80 },
+      { name: "MySQL", level: 99 },
+      { name: "MongoDB", level: 99 },
     ],
   },
   {
     category: "Tools",
     items: [
+      { name: "Redux", level: 95 },
       { name: "Git & GitHub", level: 90 },
-      { name: "Docker", level: 50 },
     ],
   },
 ];
