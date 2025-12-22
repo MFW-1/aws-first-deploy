@@ -7,7 +7,7 @@ const NAV_LINKS = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
-  { name: "Services", href: "#services" },
+  { name: "Projects", href: "#services" },
 ];
 
 // 🔒 Hydration-safe class strings
