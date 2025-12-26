@@ -10,15 +10,12 @@ const skills = [
   },
   {
     category: "Backend",
-    items: [
-      { name: "Laravel", level: 90 },
-      { name: "Node.js", level: 95 },
-    ],
+    items: [{ name: "Node.js", level: 95 }],
   },
   {
     category: "Database",
     items: [
-      { name: "MySQL", level: 99 },
+      { name: "Postgre SQL", level: 99 },
       { name: "MongoDB", level: 99 },
     ],
   },

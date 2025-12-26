@@ -1,8 +1,10 @@
-import { FaReact, FaNode, FaLaravel, FaDatabase } from "react-icons/fa";
+import { DiRedux } from "react-icons/di";
+import { FaReact, FaNode } from "react-icons/fa";
 import {
   SiNextdotjs,
   SiTailwindcss,
   SiTypescript,
+  SiPostgresql,
   SiMongodb,
 } from "react-icons/si";
 import Animate from "./Animate";
@@ -53,15 +55,15 @@ export default function HeroSection() {
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-red-500">
-            <FaLaravel size={50} />
+            <DiRedux size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              Laravel
+              Redux.js
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-orange-500">
-            <FaDatabase size={50} />
+            <SiPostgresql size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              MySQL
+              Postgre SQL
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-green-600">
