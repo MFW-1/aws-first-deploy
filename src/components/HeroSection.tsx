@@ -54,13 +54,13 @@ export default function HeroSection() {
               Node.js
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-red-500">
+          <div className="flex flex-col items-center gap-2 text-orange-700">
             <DiRedux size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               Redux.js
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-orange-500">
+          <div className="flex flex-col items-center gap-2 text-blue-500">
             <SiPostgresql size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               Postgre SQL
