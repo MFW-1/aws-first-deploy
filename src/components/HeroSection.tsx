@@ -1,4 +1,3 @@
-import { DiRedux } from "react-icons/di";
 import { FaReact, FaNode } from "react-icons/fa";
 import {
   SiNextdotjs,
@@ -6,6 +5,7 @@ import {
   SiTypescript,
   SiPostgresql,
   SiMongodb,
+  SiRedux,
 } from "react-icons/si";
 import Animate from "./Animate";
 
@@ -55,7 +55,7 @@ export default function HeroSection() {
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-orange-700">
-            <DiRedux size={50} />
+            <SiRedux size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               Redux.js
             </span>
