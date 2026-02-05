@@ -1,10 +1,12 @@
-import { FaReact, FaNode } from "react-icons/fa";
+import { FaReact } from "react-icons/fa";
+import { PiFileCSharpFill } from "react-icons/pi";
+import { DiMsqlServer } from "react-icons/di";
 import {
   SiNextdotjs,
+  SiDotnet ,
   SiTailwindcss,
   SiTypescript,
-  SiPostgresql,
-  SiMongodb,
+  SiMysql,
   SiRedux,
 } from "react-icons/si";
 import Animate from "./Animate";
@@ -36,6 +38,12 @@ export default function HeroSection() {
 
         {/* Right Tech Icons */}
         <div className="flex-1 grid grid-cols-4 sm:grid-cols-4 md:grid-cols-4 gap-6 justify-center items-center">
+          <div className="flex flex-col items-center gap-2 text-violet-500">
+            <SiDotnet size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              .Net
+            </span>
+          </div>
           <div className="flex flex-col items-center gap-2 text-indigo-500">
             <FaReact size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
@@ -48,10 +56,10 @@ export default function HeroSection() {
               Next.js
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-green-500">
-            <FaNode size={50} />
+          <div className="flex flex-col items-center gap-2 text-violet-500">
+            <PiFileCSharpFill size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              Node.js
+              .Net Web Api
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-orange-700">
@@ -61,15 +69,15 @@ export default function HeroSection() {
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-blue-500">
-            <SiPostgresql size={50} />
+            <SiMysql size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              Postgre SQL
+              MySQL
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-green-600">
-            <SiMongodb size={50} />
+          <div className="flex flex-col items-center gap-2 text-red-600">
+            <DiMsqlServer size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              MongoDB
+              SQL Server
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-sky-400">
