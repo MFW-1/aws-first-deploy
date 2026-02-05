@@ -3,7 +3,7 @@ const projects = [
     title: "Resume Management App",
     description:
       "A Full Production level Resume Management App.",
-    tech: ["React.js", "TypeScript", "Asp.Net Web Api"],
+    tech: ["React.js", "TypeScript", "Asp.Net Web Api","SQL Server"],
     link: "https://github.com/MFW-1/Resume-Management-App.git",
   },
   {
