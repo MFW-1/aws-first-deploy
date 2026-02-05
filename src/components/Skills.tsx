@@ -10,8 +10,7 @@ const skills = [
   },
   {
     category: "Backend",
-    items: [{ name: "Asp.Net MVC", level: 95 }],
-    items: [{ name: "Asp.Net Web Api", level: 95 }],
+    items: [{ name: "Asp.Net MVC", level: 95 },{ name: "Asp.Net Web Api", level: 95 }],
   },
   {
     category: "Database",
