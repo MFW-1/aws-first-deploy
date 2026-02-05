@@ -23,7 +23,6 @@ const skills = [
   {
     category: "Tools",
     items: [
-      { name: "Redux", level: 95 },
       { name: "Git & GitHub", level: 90 },
     ],
   },
