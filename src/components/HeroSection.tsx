@@ -7,7 +7,6 @@ import {
   SiTailwindcss,
   SiTypescript,
   SiMysql,
-  SiRedux,
 } from "react-icons/si";
 import Animate from "./Animate";
 
@@ -60,12 +59,6 @@ export default function HeroSection() {
             <PiFileCSharpFill size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               .Net Web Api
-            </span>
-          </div>
-          <div className="flex flex-col items-center gap-2 text-orange-700">
-            <SiRedux size={50} />
-            <span className="text-sm text-slate-700 dark:text-slate-300">
-              Redux.js
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-blue-500">
