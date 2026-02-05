@@ -40,7 +40,7 @@ export default function HeroSection() {
           <div className="flex flex-col items-center gap-2 text-violet-500">
             <SiDotnet size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              .Net
+              Asp.Net
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-indigo-500">
@@ -61,16 +61,16 @@ export default function HeroSection() {
               .Net Web Api
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-blue-500">
-            <SiMysql size={50} />
-            <span className="text-sm text-slate-700 dark:text-slate-300">
-              MySQL
-            </span>
-          </div>
           <div className="flex flex-col items-center gap-2 text-red-600">
             <DiMsqlServer size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               SQL Server
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2 text-blue-500">
+            <SiMysql size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              MySQL
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-sky-400">
