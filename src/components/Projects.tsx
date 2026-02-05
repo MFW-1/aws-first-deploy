@@ -2,6 +2,13 @@ const projects = [
   {
     title: "Portfolio Website",
     description:
+      "A Full Production level Resume Management App.",
+    tech: ["React.js", "TypeScript", "Asp.Net Web Api"],
+    link: "https://github.com/MFW-1/Resume-Management-App.git",
+  },
+  {
+    title: "Portfolio Website",
+    description:
       "A personal portfolio website showcasing projects, skills, and experience.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     link: "#",
