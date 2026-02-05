@@ -1,6 +1,6 @@
 const projects = [
   {
-    title: "Portfolio Website",
+    title: "Resume Management App",
     description:
       "A Full Production level Resume Management App.",
     tech: ["React.js", "TypeScript", "Asp.Net Web Api"],
