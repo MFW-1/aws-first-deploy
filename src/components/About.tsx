@@ -17,8 +17,6 @@ export default function About() {
             emphasis on performance, security, and user experience.
           </p>
           <p className="text-slate-700 dark:text-slate-300 mb-6">
-            My expertise spans modern frameworks like React, Next.js, Vue, and
-            backend technologies including Asp.Net MVC, Asp.Net Web Api, SQL Server, and MySQl.
             I also specialize in responsive design and UI/UX optimization using
             Tailwind CSS and TypeScript.
           </p>
