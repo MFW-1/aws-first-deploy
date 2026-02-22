@@ -4,25 +4,28 @@ const skills = [
     items: [
       { name: "React", level: 99 },
       { name: "Next.js", level: 99 },
+      { name: "React Native", level: 99 },
       { name: "Tailwind CSS", level: 100 },
       { name: "TypeScript", level: 100 },
     ],
   },
   {
     category: "Backend",
-    items: [{ name: "Asp.Net MVC", level: 95 },{ name: "Asp.Net Web Api", level: 95 }],
+    items: [{ name: "Python", level: 100 },{ name: "Django", level: 95 },{name:"FastAPI",level:95},{name:"Flask",level:70}],
   },
   {
     category: "Database",
     items: [
-      { name: "SQL Server", level: 99 },
+      { name: "MongoDB", level: 99 },
       { name: "MySQL", level: 99 },
     ],
   },
   {
-    category: "Tools",
+    category: "Tools & Additional Knowledge",
     items: [
-      { name: "Git & GitHub", level: 90 },
+      { name: "DevOps", level: 90 },
+      {name:"Chatgpt",level:96},
+      {name:"SEO (basic)",level:35}
     ],
   },
 ];
