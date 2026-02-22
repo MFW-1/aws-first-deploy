@@ -1,12 +1,11 @@
-import { FaReact } from "react-icons/fa";
-import { PiFileCSharpFill } from "react-icons/pi";
-import { DiMsqlServer } from "react-icons/di";
+import { FaReact,FaNode } from "react-icons/fa";
+import { DiDjango } from "react-icons/di";
 import {
   SiNextdotjs,
-  SiDotnet ,
-  SiTailwindcss,
+  SiMongodb,
   SiTypescript,
   SiMysql,
+  SiFastapi
 } from "react-icons/si";
 import Animate from "./Animate";
 
@@ -37,12 +36,6 @@ export default function HeroSection() {
 
         {/* Right Tech Icons */}
         <div className="flex-1 grid grid-cols-4 sm:grid-cols-4 md:grid-cols-4 gap-6 justify-center items-center">
-          <div className="flex flex-col items-center gap-2 text-violet-500">
-            <SiDotnet size={50} />
-            <span className="text-sm text-slate-700 dark:text-slate-300">
-              Asp.Net
-            </span>
-          </div>
           <div className="flex flex-col items-center gap-2 text-indigo-500">
             <FaReact size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
@@ -55,16 +48,22 @@ export default function HeroSection() {
               Next.js
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-violet-500">
-            <PiFileCSharpFill size={50} />
+          <div className="flex flex-col items-center gap-2 text-green-500">
+            <FaNode size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              .Net Web Api
+              Node.js
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-red-600">
-            <DiMsqlServer size={50} />
+          <div className="flex flex-col items-center gap-2 text-violet-500">
+            <SiFastapi size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              SQL Server
+              FastAPI
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2 text-green-600">
+            <DiDjango size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              Django
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-blue-500">
@@ -73,10 +72,10 @@ export default function HeroSection() {
               MySQL
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-sky-400">
-            <SiTailwindcss size={50} />
+          <div className="flex flex-col items-center gap-2 text-green-500">
+            <SiMongodb size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
-              Tailwind
+              MongoDB
             </span>
           </div>
           <div className="flex flex-col items-center gap-2 text-blue-600">
