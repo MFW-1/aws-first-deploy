@@ -1,17 +1,10 @@
 const projects = [
   {
-    title: "Resume Management App",
+    title: "Blogging Plateform",
     description:
-      "A Full Production level Resume Management App.",
-    tech: ["React.js", "TypeScript", "Asp.Net Web Api","SQL Server"],
-    link: "https://github.com/MFW-1/Resume-Management-App.git",
-  },
-  {
-    title: "Portfolio Website",
-    description:
-      "A personal portfolio website showcasing projects, skills, and experience.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
-    link: "#",
+      "A Modern Full-Stack Blogging Web Application Built with Django. It allows users to register, create posts, upload media, interact via comments, and manage content efficiently through an admin dashboard. Designed with clean UI principles and scalable backend architecture.",
+    tech: ["Python","Django","Bootstrap","Sqlite"],
+    link: "https://github.com/MFW-1/Blogging-platform.git",
   },
   {
     title: "Restaurant website",
