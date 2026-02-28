@@ -4,7 +4,6 @@ const skills = [
     items: [
       { name: "React", level: 99 },
       { name: "Next.js", level: 99 },
-      { name: "React Native", level: 99 },
       { name: "Tailwind CSS", level: 100 },
       { name: "TypeScript", level: 100 },
     ],
@@ -18,14 +17,15 @@ const skills = [
     items: [
       { name: "MongoDB", level: 99 },
       { name: "MySQL", level: 99 },
+      { name: "Sqlite", level: 99 },
     ],
   },
   {
     category: "Tools & Additional Knowledge",
     items: [
-      { name: "DevOps", level: 90 },
+      { name: "Git & Github", level: 99 },
+      { name: "VS Code", level: 99 },
       {name:"Chatgpt",level:96},
-      {name:"SEO (basic)",level:35}
     ],
   },
 ];
