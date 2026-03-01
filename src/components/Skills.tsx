@@ -10,7 +10,7 @@ const skills = [
   },
   {
     category: "Backend",
-    items: [{ name: "Python", level: 100 },{ name: "Django", level: 95 },{name:"FastAPI",level:95},{name:"Flask",level:70}],
+    items: [{ name: "Python", level: 100 },{ name: "Django", level: 95 },{name:"FastAPI",level:95}],
   },
   {
     category: "Database",
