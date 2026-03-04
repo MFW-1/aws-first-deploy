@@ -84,7 +84,7 @@ export default function HeroSection() {
               TypeScript
             </span>
           </div>
-          <div className="flex flex-col items-center gap-2 text-white">
+          <div className="flex flex-col items-center gap-2 text-black dark:text-white">
             <FaAws size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               Aws
