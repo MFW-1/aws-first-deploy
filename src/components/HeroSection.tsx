@@ -5,7 +5,8 @@ import {
   SiMongodb,
   SiTypescript,
   SiMysql,
-  SiFastapi
+  SiFastapi,
+  SiJavascript
 } from "react-icons/si";
 import Animate from "./Animate";
 
@@ -100,6 +101,12 @@ export default function HeroSection() {
             <FaGitAlt size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               Git & Github
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2 text-yellow-600">
+            <SiJavascript size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              JavaScript
             </span>
           </div>
         </div>
