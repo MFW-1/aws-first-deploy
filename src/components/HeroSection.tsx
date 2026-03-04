@@ -1,4 +1,4 @@
-import { FaReact,FaNode } from "react-icons/fa";
+import { FaReact,FaNode,FaAws,FaPython,FaGitAlt } from "react-icons/fa";
 import { DiDjango } from "react-icons/di";
 import {
   SiNextdotjs,
@@ -82,6 +82,24 @@ export default function HeroSection() {
             <SiTypescript size={50} />
             <span className="text-sm text-slate-700 dark:text-slate-300">
               TypeScript
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2 text-white">
+            <FaAws size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              Aws
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2 text-blue-600">
+            <FaPython size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              Python
+            </span>
+          </div>
+          <div className="flex flex-col items-center gap-2 text-red-600">
+            <FaGitAlt size={50} />
+            <span className="text-sm text-slate-700 dark:text-slate-300">
+              Git & Github
             </span>
           </div>
         </div>
